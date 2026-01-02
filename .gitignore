@@ -1,0 +1,23 @@
+# Node modules (if any)
+node_modules/
+package-lock.json
+
+# Build artifacts
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.orig
+
